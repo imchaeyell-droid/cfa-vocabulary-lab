@@ -1,0 +1,10 @@
+{
+  "name": "CFA Vocabulary Lab",
+  "short_name": "CFA Lab",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fa",
+  "theme_color": "#14243a",
+  "description": "한국어로 배우는 CFA Level I 핵심 용어 학습 앱",
+  "icons": []
+}
